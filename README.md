@@ -65,7 +65,7 @@ I'm a technology enthusiast passionate about Artificial Intelligence, automation
 
 ### 🤝 Connect With Me
 
-- Pordfolio: file:///C:/Users/Anurag%20Yadav/Downloads/index%20(2).html#home
+- Pordfolio: [Visit My Website](https://anuragg-ydv.github.io/)
 - GitHub: [@Anuragg-ydv](https://github.com/Anuragg-ydv)
 - Instagram: [@codewithanurag](https://www.instagram.com/codewithanurag/)
 
